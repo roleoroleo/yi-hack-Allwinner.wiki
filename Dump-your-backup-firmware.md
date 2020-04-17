@@ -12,7 +12,7 @@ So you need some manual skills because you have to solder 3 wires.
 
 # Physical connection
 1. Open the cam removing screws.
-2. Find the 3 uart pads (TX, RX and GND)
+2. Find the 3 uart pads (TX, RX and GND).
 Where are they?
 It depends on the model, on the y20gam model there are the labels.
 Example:
@@ -75,6 +75,7 @@ Example:
 The partition that interest us is obviously "HOME" and we must get its size.
 
 The real size in bytes is the value above * 512:
+
 0x5c00 * 0x200 = 0xb80000
 
 # Dump home_xxx (home partition):
