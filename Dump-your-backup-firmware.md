@@ -2,7 +2,7 @@ WIP
 To save a restorable backup of your cam you need only 1 file:
 * home_xxx
 
-where xxx is the suffix of your model (i.e. y203c)
+where xxx is the suffix of your model (i.e. y20gam)
 Beacuse this hack overwrite only the home and doesn't change other partitions.
 But if you want, you can backup the whole flash (except u-boot).
 
