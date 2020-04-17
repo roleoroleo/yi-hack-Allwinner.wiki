@@ -80,7 +80,7 @@ The real size in bytes is the value above * 512:
 
 # Dump home_xxx (home partition):
 1. Open putty with logging enabled.
-2. Insert an SD card into the cam (the SD must be formatted with a normal FAT32 file system)
+2. Insert an SD card into the cam (the SD must be formatted with a normal FAT32 file system).
 3. Switch on the cam.
 4. Stop the boot at the U-Boot prompt (should be "=>") pressing "Enter".
 5. Run the following command to copy the partition content to RAM.
@@ -96,7 +96,7 @@ sunxi_card0_probe
 ```
 fatls mmc 0
 ```
-8. Save the file as home_xxx, where xxx is the suffix of your model (i.e. y20gam)
+8. Save the file as home_xxx, where xxx is the suffix of your model (i.e. y20gam).
 Write the image from RAM address 0x45000000 to the SD card, length b80000 calculated above:
 ```
 fatwrite mmc 0 45000000 home.bin b80000
@@ -104,7 +104,7 @@ fatwrite mmc 0 45000000 home.bin b80000
 
 # Dump whole flash (except u-boot):
 1. Open putty.
-2. Insert an SD card into the cam (the SD must be formatted with a normal FAT32 file system)
+2. Insert an SD card into the cam (the SD must be formatted with a normal FAT32 file system).
 3. Switch on the cam.
 4. Stop the boot at the U-Boot prompt (should be "=>") pressing "Enter".
 5. Run the following command to copy the partition content to RAM.
@@ -120,8 +120,8 @@ sunxi_card0_probe
 ```
 fatls mmc 0
 ```
-8. Save the file as image_xxx, where xxx is the suffix of your model (i.e. y20gam)
-Write the image from RAM address 0x45000000 to the SD card, length f80000 (flash size - 0x80000)
+8. Save the file as image_xxx, where xxx is the suffix of your model (i.e. y20gam).
+Write the image from RAM address 0x45000000 to the SD card, length f80000 (flash size - 0x80000):
 ```
 fatwrite mmc 0 45000000 image.bin f80000
 ```
