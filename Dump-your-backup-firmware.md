@@ -17,7 +17,7 @@ So you need some manual skills because you have to solder 3 wires.
 Where are they?
 It depends on the model, on the y20gam model there are the labels.
 Example:
-![uart pads](https://user-images.githubusercontent.com/30877356/66596004-000c3d00-eb94-11e9-8015-a71412c53627.jpg)
+![serial](https://user-images.githubusercontent.com/39277388/79572296-fc1a2400-80bc-11ea-9d39-e198c67b6c6f.jpg)
 3. Connect the pads to a ttl-rs232/usb adapter (rx, tx and GND).
 4. Open putty with logging enabled.
 5. Switch on the cam.
