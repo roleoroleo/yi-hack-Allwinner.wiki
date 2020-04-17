@@ -1,4 +1,5 @@
-WIP
+_Thanks to rogerb831 - https://github.com/roleoroleo/yi-hack-MStar/issues/91_
+
 To save a restorable backup of your cam you need only 1 file:
 * home_xxx
 
