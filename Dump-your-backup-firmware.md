@@ -7,7 +7,7 @@ Beacuse this hack overwrite only the home and doesn't change other partitions.
 But if you want, you can backup the whole flash (except u-boot).
 
 The home partition is a jffs2 images.
-To save this file without a previous hack, you need to extract using a serial connection.
+To save this file without a previous hack, you need to extract it using a serial connection.
 So you need some manual skills because you have to solder 3 wires.
 
 # Physical connection
