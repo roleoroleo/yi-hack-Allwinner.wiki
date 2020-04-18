@@ -6,4 +6,4 @@ https://github.com/lindenis-org/lindenis-v536-prebuilt/tree/master/gcc/linux-x86
 
 and copy it to
 
-/opt/yi/toolchain-sunxi-musl/toolchain
+/opt/yi/toolchain-sunxi-musl
