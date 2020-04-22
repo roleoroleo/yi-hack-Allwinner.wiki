@@ -3,8 +3,7 @@ _Thanks to rogerb831 - https://github.com/roleoroleo/yi-hack-MStar/issues/91_
 To save a restorable backup of your cam you need only 1 file:
 * home_xxx
 
-where xxx is the suffix of your model (i.e. y20gam)
-Beacuse this hack overwrite only the home and doesn't change other partitions.
+where xxx is the suffix of your model (i.e. y20gam), beacuse this hack overwrite only the home and doesn't change other partitions.
 But if you want, you can backup the whole flash (except u-boot).
 
 The home partition is a jffs2 images.
