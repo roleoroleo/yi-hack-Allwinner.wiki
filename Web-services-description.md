@@ -28,7 +28,7 @@ http://IP:8080/cgi-bin/eventsfile.sh?dirname=2020Y01M01D01H
 
 List of mp4 files contained in a specific directory.
 
-### Delete directory
+### Delete directories
 http://IP:8080/cgi-bin/eventsdirdel.sh?dir=all
 
 Remove all directories (containing registered mp4 files).
