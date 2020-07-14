@@ -92,3 +92,5 @@ copy it from the output of the fatload command and convert it to hexadecimal (12
 device 0 offset 0x440000, size 0xb80000
 SF: 12058624 bytes @ 0x440000 time:14825 ms Written: OK
 ```
+
+7. Reset and cross your fingers.
