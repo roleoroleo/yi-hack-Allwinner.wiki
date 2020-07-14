@@ -1,6 +1,6 @@
 If the camera no longer starts, wait before throwing it out the window.
 Probably the home partition is broken but the bootloader is ok, therefore you have a last chance to restore it.
-To do this, however, you need to connect the serial port and type some commands using the the console.
+To do this, however, you need to connect the serial port and type some commands using the console.
 
 # Prepare SD card
 Probably your home partition is broken, so you need a backup copy to restore it.
