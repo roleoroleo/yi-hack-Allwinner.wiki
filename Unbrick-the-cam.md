@@ -64,6 +64,7 @@ SF: Detected en25qh128 with page size 256 Bytes, erase size 64 KiB, total 16 MiB
 ```
 
 5. Get the parameters for write command
+
 To run the last command you need 3 parameters:
 - address: the RAM address used above (45000000)
 - offset: is the offset in flash where mtdblock3 starts
