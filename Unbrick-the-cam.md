@@ -69,7 +69,7 @@ To run the last command you need 3 parameters:
 - address: the RAM address used above (45000000)
 - offset: is the offset in flash where mtdblock3 starts
 
-According to the table below:
+According to the table below it's 440000
 ```
 root@xiaoyi:/# cat /proc/mtd
 dev:    start    size   erasesize  name
@@ -82,7 +82,6 @@ mtd5: 00fe0000 00010000 00010000 "mfg"
 mtd6: 00ff0000 00010000 00010000 "conf"
 mtd7: 00000000 00000000 00000000 "UDISK"
 ```
-is 80000 + 240000 + 180000 = 440000
 - len: len of the file mtd3block.bin
 copy it from the output of the fatload command and convert it to hexadecimal (12058624 => b80000)
 
