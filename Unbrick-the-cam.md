@@ -83,6 +83,7 @@ mtd6: 00ff0000 00010000 00010000 "conf"
 mtd7: 00000000 00000000 00000000 "UDISK"
 ```
 - len: len of the file mtd3block.bin
+
 copy it from the output of the fatload command and convert it to hexadecimal (12058624 => b80000)
 
 6. Write the file from RAM memory to SPI flash using parameters above:
