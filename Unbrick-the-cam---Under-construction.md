@@ -53,7 +53,7 @@ host_caps:0x3000003f
 
 3. Load the file mtdblock3.bin from SD to RAM memory (address 0x45000000):
 ```
-=> fatload mmc 0 45000000 mtd3.bin
+=> fatload mmc 0 45000000 mtdblock3.bin
 12058624 bytes read in 1002 ms (11.5 MiB/s)
 ```
 
