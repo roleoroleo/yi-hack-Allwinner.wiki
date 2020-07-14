@@ -47,7 +47,7 @@ host_caps:0x3000003f
             newhome/
  12058624   mtdblock3.bin
 
-9 file(s), 8 dir(s)
+3 file(s), 5 dir(s)
 ```
 
 3. Load the file mtdblock3.bin from SD to RAM memory (address 0x45000000):
