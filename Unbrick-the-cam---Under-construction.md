@@ -64,7 +64,7 @@ sf: bus-0 cs-0 spedd-50000000Hz mode-3000
 SF: Detected en25qh128 with page size 256 Bytes, erase size 64 KiB, total 16 MiB
 ```
 
-5. Get the parameters for write command
+5. Get the parameters for erase and write commands
 
 To run the last command you need 3 parameters:
 - address: the RAM address used above (45000000)
@@ -87,11 +87,17 @@ mtd7: 00000000 00000000 00000000 "UDISK"
 
 copy it from the output of the fatload command and convert it to hexadecimal (12058624 => b80000)
 
-6. Write the file from RAM memory to SPI flash using parameters above:
+6. Erase the flash memory using parameters above:
+```
+=> sf erase 440000 b80000
+SF: 12058624 bytes @ 0x440000 Erased: OK
+```
+
+7. Write the file from RAM memory to SPI flash using parameters above:
 ```
 => sf write 45000000 440000 b80000
 device 0 offset 0x440000, size 0xb80000
 SF: 12058624 bytes @ 0x440000 time:14825 ms Written: OK
 ```
 
-7. Reset and cross your fingers.
+8. Reset and cross your fingers.
