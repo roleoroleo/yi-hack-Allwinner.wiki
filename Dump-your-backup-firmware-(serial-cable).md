@@ -18,7 +18,7 @@ It depends on the model, on the y20gam model there are the labels.
 Example:
 ![serial](https://user-images.githubusercontent.com/39277388/79572296-fc1a2400-80bc-11ea-9d39-e198c67b6c6f.jpg)
 3. Connect the pads to a ttl-rs232/usb adapter (rx, tx and GND).
-4. Open putty with logging enabled.
+4. Open putty with settings 115200 N81 and logging enabled.
 5. Switch on the cam.
 Now, if the connection is ok, you will see the uboot and kernel logs on the screen.
 Otherwise, restart from point 2.
