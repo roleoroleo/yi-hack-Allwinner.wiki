@@ -1,8 +1,8 @@
 If you want to remove the hack, use this package:
 
-y20ga model: [unhack_y20ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner/files/5297012/unhack_y20ga.tar.gz)
+y20ga model: [unhack_y20ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner/files/5335079/unhack_y20ga.tar.gz)
 
-y25ga model: [unhack_y25ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner/files/5297014/unhack_y25ga.tar.gz)
+y25ga model: [unhack_y25ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinner/files/5335082/unhack_y25ga.tar.gz)
 
 1. Decompress the file into the root folder of your SD card.
 2. Insert the SD card into the cam.
