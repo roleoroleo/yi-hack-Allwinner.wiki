@@ -7,5 +7,5 @@ y25ga model: [unhack_y25ga.tar.gz](https://github.com/roleoroleo/yi-hack-Allwinn
 1. Decompress the file into the root folder of your SD card.
 2. Insert the SD card into the cam.
 3. Power on the cam.
-4. Wait for a reboot (1/2 minutes).
+4. Wait for a reboot (1-2 minutes).
 5. Extract the SD card.
