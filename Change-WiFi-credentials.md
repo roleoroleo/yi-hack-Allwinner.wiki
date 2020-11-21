@@ -16,3 +16,4 @@ If you wanto to change WiFi ssid and password without using the Yi app, you can 
 6. The cam will reboot once.
 7. Check the wifi connection.
 8. Remove the SD card.
+9. The script makes a backup of the flash partition where are stored ssid and password (in case something goes wrong).
