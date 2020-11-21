@@ -6,13 +6,13 @@ If you wanto to change WiFi ssid and password without using the Yi app, you can 
    * Don't use backslash char \
    * Don't use double quote " around ssid and psk
    * Space chars are allowed
-3. When you open the SD card you must have the yi-hack folder with 3 files inside.
+4. When you open the SD card you must have the yi-hack folder with 3 files inside.
 ```
 / --- yi-hack --- configure_wifi.cfg
               |-- configure_wifi.sh
               |-- startup.sh
 ```
-4. Insert the SD into the cam and power on it.
-5. The cam will reboot once.
-6. Check the wifi connection.
-7. Remove the SD card.
+5. Insert the SD into the cam and power on it.
+6. The cam will reboot once.
+7. Check the wifi connection.
+8. Remove the SD card.
