@@ -3,6 +3,7 @@ There are web services useful for many functions. The default format is JSON (or
 ## Table of Contents
 
 - [Snapshot](#snapshot)
+- [Record](#record)
 - [Motion events management](#motion-events-management)
 - [Configuration](#configuration)
 - [Camera settings](#camera-settings)
@@ -18,6 +19,11 @@ RES: high or low (default high)
 WATERMARK: yes or no (default no)
 
 FILE: name of the file you want to save in /tmp/sd/record/
+
+## Record
+http://IP:8080/cgi-bin/record.sh?time=TIME
+
+Start recording of a video TIME seconds long.
 
 ## Motion events management
 ### List directories
