@@ -5,6 +5,7 @@ There are web services useful for many functions. The default format is JSON (or
 - [Links](#links)
 - [Snapshot](#snapshot)
 - [Record](#record)
+- [Privacy](#privacy)
 - [Motion events management](#motion-events-management)
 - [Configuration](#configuration)
 - [Camera settings](#camera-settings)
@@ -32,6 +33,12 @@ FILE: name of the file you want to save in /tmp/sd/record/
 http://IP:8080/cgi-bin/record.sh?time=TIME
 
 Start recording of a video TIME seconds long.
+
+## Privacy
+http://IP:8080/cgi-bin/privacy.sh?value=VALUE
+
+VALUE: on, off or status
+Set privacy on or off, or get the status. Privacy "on" means rtsp and snapshot disabled, privacy "off" means rtsp and snapshot enabled.
 
 ## Motion events management
 ### List directories
@@ -127,6 +134,9 @@ http://IP:8080/cgi-bin/camera_settings.sh?conf=value
 | switch_on | yes/no | Switch on/off the video on the camera |
 | save_video_on_motion | yes/no | If enabled, video will be saved only when a motion is detected. If disabled, video will be always saved. (It takes effect only if recording is enabled)  |
 | sensitivity | low/medium/high | Detection sensitivity (low, medium or high) |
+| ai_human_detection | yes/no | Enable AI human detection |
+| sound_detection | yes/no | Enable sound detection |
+| sound_sensitivity | 50/60/70/80/90 | Set sound detection sensitivity |
 | led | yes/no | Set status led on or off |
 | ir | yes/no | Enable IR led for night vision |
 | rotate | yes/no | Enable image rotation for ceiling mount |
@@ -167,6 +177,7 @@ http://IP:8080/cgi-bin/service.sh?name=NAME&action=ACTION&param1=PARAM1&param2=P
 | ftpd | start/stop/status | busybox/pure-ftpd | N/A | ftpd: use param1 to set which daemon use |
 | mqtt | start/stop/status | N/A | N/A | mqtt to send motion events to a broker |
 | mp4record | start/stop/status | N/A | N/A | mp4record (yi program that saves mp4 videos) |
+| all | start/stop/status | N/A | N/A | all above services |
 
 ## PTZ
 ### Move manually
