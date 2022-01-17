@@ -4,7 +4,7 @@ Probably the home partition is broken but the bootloader is ok, therefore you ha
 This page is also useful if you want to remove the hack and restore the cam to the factory software.
 
 There are two different ways to unbrick the cam:
-1. The soft way doesn't need to use a soldering iron and is described here:
+1. The soft way doesn't need to use a soldering iron and is described here (thanks to @74ls04):
 
    https://github.com/roleoroleo/yi-hack-Allwinner/tree/master/unbrick
 
