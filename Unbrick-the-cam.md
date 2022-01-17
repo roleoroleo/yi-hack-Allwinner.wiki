@@ -6,7 +6,7 @@ This page is also useful if you want to remove the hack and restore the cam to t
 There are two different ways to unbrick the cam:
 1. The soft way doesn't need to use a soldering iron and is described here:
 
-   https://github.com/roleoroleo/yi-hack-Allwinner-v2/tree/master/unbrick
+   https://github.com/roleoroleo/yi-hack-Allwinner/tree/master/unbrick
 
 2. The hard way is described  below.
 
