@@ -196,14 +196,26 @@ NUMBER=preset number (required option).
 Audio from the microphone is available with the rtsp stream.
 Audio to the speaker is sent through 2 web services.
 ### Speak
-http://IP:8080/cgi-bin/speak.sh?lang=LANG
+http://IP:8080/cgi-bin/speak.sh?lang=LANG&vol=VOL&voldb=VOLDB
 
 LANG=language (en-US, en-GB, de-DE, es-ES, fr-FR, it-IT)
+
+VOL=volume as a multiplier (0.0 / 5.0)
+
+VOLDB=volume in dB (-12.0 / 12.0)
+
+Don't use both vol and voldb, just one.
 
 Add the message you want to speech in clear text in the payload and send it with the POST method.
 
 ### Speaker
-http://IP:8080/cgi-bin/speaker.sh
+http://IP:8080/cgi-bin/speaker.sh&vol=VOL&voldb=VOLDB
+
+VOL=volume as a multiplier (0.0 / 5.0)
+
+VOLDB=volume in dB (-12.0 / 12.0)
+
+Don't use both vol and voldb, just one.
 
 Add the raw audio in the payload and send it with the POST method.
 The format must be 16 KHz, 16 bit, mono (S16LE).
