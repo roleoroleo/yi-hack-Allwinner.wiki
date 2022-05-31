@@ -20,7 +20,7 @@ chmod 0600 /home/yi-hack/.ssh/authorized_keys
 5. Restart the cam:
 ```
 sync
-reboot -f
+reboot
 ```
 
 6. If you want to disable the password login, edit /home/yi-hack/script/system.sh and add the option "-s" to dropbear.
