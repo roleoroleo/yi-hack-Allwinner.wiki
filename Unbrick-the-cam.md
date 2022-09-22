@@ -12,6 +12,8 @@ There are two different ways to unbrick the cam:
 
    But to do this, you need to connect the serial port and type some commands using the console.
 
+See this post for more details: https://github.com/roleoroleo/yi-hack-Allwinner/issues/365
+
 # Prepare SD card
 Probably your home partition is broken, so you need a backup copy to restore it.
 If you followed the backup procedure then you should have the mtdblock3.bin file, which is the home partition you need.
