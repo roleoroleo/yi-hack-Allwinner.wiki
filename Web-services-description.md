@@ -108,6 +108,9 @@ http://IP:8080/cgi-bin/get_configs.sh?conf=CONF
 | system | Get system configuration |
 | mqtt | Get mqtt configuration |
 | camera | Get camera settings |
+| proxychains | Get proxychains settings |
+| ptz_presets | Get PTZ presets settings |
+| mqtt_advertise | Get MQTT advertise settings |
 
 ### Set configuration
 http://IP:8080/cgi-bin/set_configs.sh?conf=CONF
@@ -117,6 +120,8 @@ http://IP:8080/cgi-bin/set_configs.sh?conf=CONF
 | system | Update system configuration |
 | mqtt | Update mqtt configuration |
 | camera | Update camera settings |
+| proxychains | Update proxychains settings |
+| mqtt_advertise | Update MQTT advertise settings |
 
 Need POST mehod with a json file.
 
@@ -140,6 +145,7 @@ http://IP:8080/cgi-bin/camera_settings.sh?conf=value
 | led | yes/no | Set status led on or off |
 | ir | yes/no | Enable IR led for night vision |
 | rotate | yes/no | Enable image rotation for ceiling mount |
+| cruise | off/presets/360 | Enable cruise mode (the cam moves around between presets or 360) |
 
 Save settings on camera.conf and send IPC commands to the cam (no reboot is needed).
 
@@ -187,8 +193,18 @@ DIRECTION=left, right, up or down (required option).
 
 TIME=period of movement (default 0.3 s).
 
+### Add preset
+http://IP:8080/cgi-bin/preset.sh?action=add_preset&name=NAME
+
+NAME=preset name (required option).
+
+### Delete preset
+http://IP:8080/cgi-bin/preset.sh?action=del_preset&num=NUMBER
+
+NUMBER=preset number (required option).
+
 ### Go to preset
-http://IP:8080/cgi-bin/preset.sh?num=NUMBER
+http://IP:8080/cgi-bin/preset.sh?action=go_preset&num=NUMBER
 
 NUMBER=preset number (required option).
 
@@ -209,7 +225,7 @@ Don't use both vol and voldb, just one.
 Add the message you want to speech in clear text in the payload and send it with the POST method.
 
 ### Speaker
-http://IP:8080/cgi-bin/speaker.sh&vol=VOL&voldb=VOLDB
+http://IP:8080/cgi-bin/speaker.sh?vol=VOL&voldb=VOLDB
 
 VOL=volume as a multiplier (0.0 / 5.0)
 
@@ -218,6 +234,14 @@ VOLDB=volume in dB (-12.0 / 12.0)
 Don't use both vol and voldb, just one.
 
 Add the raw audio in the payload and send it with the POST method.
+The format must be 16 KHz, 16 bit, mono (S16LE).
+
+### Speaker file
+http://IP:8080/cgi-bin/speaker_file.sh?voldb=VOLDB
+
+VOLDB=volume in dB (-12.0 / 12.0)
+
+Add the name of an audio file saved in /tmp/sd/audio in the payload and send it with the POST method.
 The format must be 16 KHz, 16 bit, mono (S16LE).
 
 ## Wifi
