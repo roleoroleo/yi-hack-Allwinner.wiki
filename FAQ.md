@@ -14,7 +14,7 @@ Check if the sd card contains a folder called "Factory.done".
 
 If it exists the hack completed successfully.
 
-Try to open the web site and remember that the port used is 8080.
+Try to open the web site and remember that the port used is 80.
 
 The reason it doesn't work could be:
 - wrong structure of files and dirs
