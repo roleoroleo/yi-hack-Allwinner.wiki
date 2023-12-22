@@ -7,7 +7,7 @@ If you don't want to upgrade your cam man with the OTA feature, you can use two 
 
 1. Download the file from the release section of the repo.
 2. Copy the file in the root folder of the sd card.
-3. Rename the file replacing the version numbers with the 'x' char (y20_0.3.7.tgz -> y20_x.x.x.tgz)
+3. Rename the file replacing the version numbers with the 'x' char (y20ga_0.3.7.tgz -> y20ga_x.x.x.tgz)
 4. Go to the Maintenance page in the webgui.
 5. Click "UPGRADE FIRMWARE" button.
 6. Wait for the reboot.
